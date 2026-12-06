@@ -1,11 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
 site:
-  title: "Gutter Services Cost Handbook"
+  title: Gutter Services Cost Handbook
   structure:
     - type: space
       key: space-handbook
-      title: "Gutter Services"
+      title: Gutter Services
       path: handbook
       default: true
       content:
